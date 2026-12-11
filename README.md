@@ -16,7 +16,7 @@ gemini extensions install https://github.com/adelyons-mcp/ashbook
 1. In the Ashbook app, open **Settings → Connect an AI assistant (web edition: Account → Connect an AI assistant)** and tap Connect. You get an 8-character
    code that works once, for ten minutes.
 2. In Gemini CLI, run `/mcp auth ashbook`. Your browser opens the authorize page; type the code.
-3. Ask in plain words. Tools: `humidor_overview`, `find_stock`, `low_stock`, `recent_receiving`, `stock_movement`, `climate_history`, `tasting_journal`.
+3. Ask in plain words. Tools: `humidor_overview`, `find_stock`, `low_stock`, `recent_receiving`, `stock_movement`, `climate_history`, `tasting_journal`, `add_to_humidor`, `log_smoke`.
 
 Disconnect any time from the same screen in the app. Some apps include this with their paid plan
 or Pro; the app's Connect screen says so.
